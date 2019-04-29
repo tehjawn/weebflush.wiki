@@ -1,12 +1,13 @@
-Welcome to the weebflush wiki!
-
-- Imitation (Charades, Impressions, etc.)
-- Knowledge (Characters, Shows, Quotes, etc.)
-- IRL (Never Have I Ever, Truth or Dare, etc.)
-- Pick A Stand (Vote, Pitch, etc.)
+**Welcome to the WeebFlush wiki!**
 
 ---
 
-[About Game](https://github.com/tehjawn/weebflush/wiki/About-Game)
-[Expansion Ideas](https://github.com/tehjawn/weebflush/wiki/Expansion-Ideas)
-[List of Cards](https://github.com/tehjawn/weebflush/wiki/List-of-Cards)
+### WeebFlush is a game about weebs and drinking.
+
+---
+
+**Main Menu**
+
+1. [About Game](https://github.com/tehjawn/weebflush/wiki/About-Game)
+2. [Expansion Ideas](https://github.com/tehjawn/weebflush/wiki/Expansion-Ideas)
+3. [List of Cards](https://github.com/tehjawn/weebflush/wiki/List-of-Cards)

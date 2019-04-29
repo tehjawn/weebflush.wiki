@@ -1,0 +1,1 @@
+AZNFLUSH but for weebs... and may not end up like aznflush.. but idea was kickstarted from there so yeah

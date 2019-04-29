@@ -1,5 +1,13 @@
 # Full list of all cards in WeebFlush v1.0
 
+**4 Card Categories**
+- Imitation (Charades, Impressions, etc.)
+- Knowledge (Characters, Shows, Quotes, etc.)
+- IRL (Never Have I Ever, Truth or Dare, etc.)
+- Pick A Stand (Vote, Pitch, etc.)
+
+---
+
 **Imitation**
 * Take turns imitating Pikachu saying "Pika pika". The person with the worst impression takes a sip.
 
